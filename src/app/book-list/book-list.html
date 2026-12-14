@@ -1,0 +1,12 @@
+<h1>Books</h1>
+
+<div class="book-grid">
+  @for (book of books(); track book.id) {
+    <div class="book">
+      <h2>{{ book.title }}</h2>
+      <p>{{ book.author }} ({{ book.year }})</p>
+      <p>{{ book.genre }} - {{ book.availability }}</p>
+      <a [routerLink]="['/books', book.id]">View details</a>
+    </div>
+  }
+</div>

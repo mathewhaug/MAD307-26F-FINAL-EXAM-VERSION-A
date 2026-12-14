@@ -1,0 +1,17 @@
+@if (book(); as book) {
+  <h1>{{ book.title }}</h1>
+  <p><strong>Author:</strong> {{ book.author }}</p>
+  <p><strong>Year:</strong> {{ book.year }}</p>
+  <p><strong>Genre:</strong> {{ book.genre }}</p>
+  <p><strong>Pages:</strong> {{ book.pages }}</p>
+  <p><strong>Branch:</strong> {{ book.branch }}</p>
+  <p><strong>Availability:</strong> {{ book.availability }}</p>
+  @if (book.dueDate) {
+    <p><strong>Due:</strong> {{ book.dueDate }}</p>
+  }
+  <p>{{ book.description }}</p>
+} @else {
+  <p>No book loaded</p>
+}
+
+<a routerLink="/">Back to books</a>
